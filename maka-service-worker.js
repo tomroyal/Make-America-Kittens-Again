@@ -14,3 +14,13 @@ browser.contextMenus.onClicked.addListener(async (info, tab) => {
 		browser.tabs.sendMessage(tab.id, { action: "makaUndo" });
 	}
 });
+
+browser.runtime.onInstalled.addListener(function(details) {
+  if (details.reason === "update") {	  
+	  if (Date.now() < 1798675186000){
+		  browser.tabs.create({ url: "/charity26/appeal26.html"});
+	  }
+	  
+  }
+});
+

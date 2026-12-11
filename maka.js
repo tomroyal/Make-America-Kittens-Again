@@ -1,5 +1,5 @@
 // maka.js - part of make america kittens again
-// v3.0.1
+// v3.0.2
 // by Tom Royal 
 // tomroyal.com
 // Thanks to jSanchoDev, akiatoji, mcoker, thunfischtoast and the many others who've contributesd help, advice and PRs
